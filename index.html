@@ -241,6 +241,12 @@ html{overflow-x:hidden;overflow-x:clip}
 .fono footer{display:flex;align-items:center;gap:8px;padding:8px 10px 18px}
 #caja{flex:1;min-width:0;margin:0;padding:9px 13px;border-radius:20px;background:#ffffff1a;color:#fff;font:14px/1.35 -apple-system,system-ui,sans-serif;white-space:nowrap;overflow:hidden}#caja.vacia{color:#85858c}
 #enviar{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#ffffff26;transition:.2s}#enviar.listo{background:#1ed760;color:#07130a;transform:scale(1.15)}
+/* ajustes móviles */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button,.btn,input,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.toy{touch-action:none}
+img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+@supports(height:1dvh){.fono .vidrio{height:min(540px,76dvh)}}
 </style>
 </head>
 <body>
